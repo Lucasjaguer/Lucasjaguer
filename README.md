@@ -1,4 +1,10 @@
-## Hi there 👋
+ 👋 Olá olá !Qa de software na empresa DBserver
+
+💡 Tecnologia e qualidade de software
+
+
+Este repositório é dedicado a projetos de desenvolvimento pessoal e profissional, com ênfase em automação de testes, onde aplico e aprimoro meus conhecimentos na área.
+
 
 <!--
 **Lucasjaguer/Lucasjaguer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
